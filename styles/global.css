@@ -35,15 +35,22 @@
   --text-heading: #F9F9F9;
 
   /* Fonts */
-  --font-family-leckerli: 'lerckerli one', sans-serif;
-  --logo: 400 2.5rem/auto var(--font-family-leckerli);
+  --font-family-leckerli: 'Leckerli One', sans-serif;
+  --logo: 400 2.5rem/normal var(--font-family-leckerli);
 
   --font-family-baloo: 'baloo 2', sans-serif;
-  --heading-md: 700 1.75rem/auto var(--font-family-baloo);
-  --heading-sm: 700 1.125rem/auto var(--font-family-baloo);
+  --heading-md: 700 1.75rem/normal var(--font-family-baloo);
+  --heading-sm: 700 1.125rem/normal var(--font-family-baloo);
 
   --font-family-sans: 'open sans', sans-serif;
-  --body-md: 500 1rem/auto var(--font-family-sans);
-  --body-sm: 500 0.875rem/auto var(--font-family-sans);
-  --body-xs: 500 0.75rem/auto var(--font-family-sans);
+  --body-md: 500 1rem/normal var(--font-family-sans);
+  --body-sm: 500 0.875rem/normal var(--font-family-sans);
+  --body-xs: 500 0.75rem/normal var(--font-family-sans);
+}
+
+#app {
+  display: grid;
+  grid-template-columns: 33% 67%;
+  background-color: var(--shape-background);
+  height: 100vh;
 }

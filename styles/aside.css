@@ -1,0 +1,21 @@
+.aside-container {
+  background: url(../assets/images/Background.png) no-repeat center/cover;
+
+  #legend {
+    padding: 32px;
+    img {
+      width: 2.8125rem;
+      height: 3rem;
+    }
+
+    h1 {
+      font: var(--logo);
+      color: var(--pink);
+    }
+
+    p {
+      font: var(--body-md);
+      color: var(--text-heading);
+    }
+  }
+}
