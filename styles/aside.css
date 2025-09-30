@@ -1,6 +1,7 @@
 .aside-container {
+  border-radius: 0.5rem;
   background: url(../assets/images/Background.png) no-repeat center/cover;
-
+  overflow: hidden;
   #legend {
     padding: 32px;
     img {

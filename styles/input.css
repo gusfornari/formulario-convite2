@@ -1,0 +1,67 @@
+input {
+  height: 48px;
+  min-width: 272px;
+  border: 1px solid var(--input-stroke);
+  border-radius: 8px;
+  background: var(--input-base);
+  display: block;
+  margin-top: 12px;
+}
+
+input[type="radio"]{
+  all: unset;
+}
+
+#name {
+  width: 560px;;
+}
+
+.radio-wrapper {
+  display: flex;
+  height: 48px;
+  width: 272px;
+  border: 1px solid var(--input-stroke);
+  border-radius: 8px;
+  background: var(--input-base);
+  margin-top: 12px;
+  padding: 4px;
+  align-items: center;
+  justify-content: center;
+
+  svg {
+    width: 16px;
+    height: 16px;
+  }
+
+}
+
+.radio-inner:has(:checked) {
+  border-radius: 5px;
+  background-color: var(--shape-button);
+
+  label {
+    color: var(--text-heading);
+  }
+
+  svg {
+    color: var(--brand-light);
+  }
+}
+
+.radio-inner {
+  width: 129px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+
+  
+  svg {
+    vertical-align: middle;
+    margin-right: 8px;
+    margin-bottom: 5px;
+    color: var(--input-placeholder);
+  }
+  
+}

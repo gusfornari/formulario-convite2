@@ -1,0 +1,5 @@
+.main-container {
+  background-color: var(--shape-body);
+  border-radius: 0.5rem;
+  overflow: auto;
+}
