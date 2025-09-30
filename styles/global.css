@@ -86,3 +86,14 @@ label {
   font: var(--body-sm);
   color: var(--text-body);
 }
+
+#grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+::placeholder {
+  color: var(--input-placeholder);
+  font: var(--body-md);
+}
