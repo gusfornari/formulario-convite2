@@ -21,6 +21,7 @@ textarea {
   color: var(--text-heading);
   font: var(--body-md);
   padding: 16px;
+  margin-bottom: 48px;
 }
 
 
