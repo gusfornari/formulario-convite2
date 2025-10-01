@@ -57,7 +57,7 @@
             <label for="type">Tipo</label>
               <div class="radio-wrapper">
                 <div class="radio-inner">
-                  <input type="radio" name="type" value="in-person" id="in-person">
+                  <input type="radio" name="type" value="in-person" id="in-person" checked>
                   <label for="in-person">
                     <span class="radio-image">
                       <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -81,6 +81,11 @@
                 <label for="local">Local</label>
                 <input type="text" placeholder="Link ou endereço" name="local" id="local">
               </div>
+          </div>
+
+          <div class="textarea-wrapper">
+            <label for="description">Descrição</label>
+            <textarea name="description" id="description" placeholder="Escreva sobre os detalhes do evento"></textarea>
           </div>
         </fieldset>
       </form>

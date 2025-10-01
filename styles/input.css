@@ -1,4 +1,4 @@
-input {
+input, textarea {
   height: 48px;
   min-width: 272px;
   border: 1px solid var(--input-stroke);
@@ -7,6 +7,27 @@ input {
   display: block;
   margin-top: 12px;
   padding: 16px;
+}
+
+textarea {
+  all: unset;
+  height: 136px;
+  width: 560px;
+  display: block;
+  border: 1px solid var(--input-stroke);
+  border-radius: 8px;
+  background: var(--input-base);
+  margin-top: 12px;
+  color: var(--text-heading);
+  font: var(--body-md);
+  padding: 16px;
+}
+
+
+
+input[type="text"]{
+  color: var(--text-heading);
+  font: var(--body-md);
 }
 
 input:hover{
@@ -29,6 +50,7 @@ input[type="radio"]{
 }
 
 .radio-wrapper {
+  margin-bottom: 16px;
   display: flex;
   height: 48px;
   width: 272px;
