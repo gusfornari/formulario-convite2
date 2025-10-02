@@ -83,8 +83,8 @@
               </div>
           </div>
 
+          <label for="description">Descrição</label>
           <div class="textarea-wrapper">
-            <label for="description">Descrição</label>
             <textarea name="description" id="description" placeholder="Escreva sobre os detalhes do evento"></textarea>
           </div>
         </fieldset>
@@ -240,14 +240,11 @@
             </div>
 
             <label>Estilo</label>
-            <div class="toggle-switch">
-              <div class="switch">
-                <div class="button">
-                  <input type="checkbox" name="checkbox" id="checkbox">
-                </div>
-              </div>
-              <label>Escuro</label>
-            </div>
+            <label class="toggle-container toggle-switch">
+              <input type="checkbox" id="darktoggle">
+              <span class="slider"></span>
+              <span class="toggle-label" data-label-off="Escuro" data-label-on="Claro"></span>
+            </label>
         </fieldset>
       </form>
     </main>
