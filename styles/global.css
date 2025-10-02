@@ -97,3 +97,10 @@ label {
   color: var(--input-placeholder);
   font: var(--body-md);
 }
+
+.grid2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 28px;
+}

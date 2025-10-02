@@ -84,3 +84,64 @@
   border-radius: 999px;
   background-color: var(--cyan);
 }
+
+.radio-inner3{
+  width: 134px;
+  padding: 4px 4px 8px 4px;
+  display: flex;
+  flex-direction: column;
+  border-radius: 8px;
+  border: 1px solid var(--input-stroke);
+  text-align: center;
+
+  label {
+    img {
+      height: 64px;
+      width: 124px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 8px;
+    }
+  }
+}
+.radio-wrapper3{
+  label:nth-child(1) {
+    display: flex;
+    margin-top: 28px;
+    margin-bottom: 16px;
+  }
+}
+
+.radio-inner3:has(:checked, :hover) {
+  border: 2px solid var(--brand-light);
+}
+
+.switch{
+  display: flex;
+  align-items: center;
+  width: 64px;
+  height: 32px;
+  background-color: var(--input-base);
+  border: 1px solid var(--input-stroke);
+  border-radius: 999px;
+  padding: 4px;
+}
+
+#checkbox {
+  all: unset;
+}
+
+.button {
+  width: 24px;
+  height: 24px;
+  border-radius: 24px;
+  background-color: var(--input-stroke);
+}
+
+.toggle-switch {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 20px;
+}
