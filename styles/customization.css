@@ -193,6 +193,7 @@
 }
 
 .filearea-wrapper {
+  margin-bottom: 48px;
   display: flex;
   align-items: center;
   p {

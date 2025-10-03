@@ -109,3 +109,8 @@ label {
   display: grid;
   grid-template-columns: 40% 60%;  
 }
+
+.flex {
+  display: flex;
+  gap: 16px;
+}
