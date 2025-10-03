@@ -104,3 +104,8 @@ label {
   gap: 8px;
   margin-bottom: 28px;
 }
+
+.flex3 {
+  display: grid;
+  grid-template-columns: 40% 60%;  
+}
